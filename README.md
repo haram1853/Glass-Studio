@@ -1,18 +1,23 @@
 # Glass Studio
 
-Android app with a Liquid Glass-inspired widget collection for Samsung and other Android launchers.
+An Android widget collection with a Liquid Glass-inspired look, designed for Samsung One UI and other Android launchers.
 
-## First version
-- Compose-based widget gallery and setup guide
-- Real home-screen clock, battery and calendar widgets (Jetpack Glance)
-- Glass-inspired dark UI
-- GitHub Actions workflow to build a debug APK
+## Included in v1
+- **Glass Clock** — home-screen clock and date widget.
+- **Glass Battery** — reads the current battery level.
+- **Glass Calendar** — date, weekday and month widget.
+- Compose-based app screen with widget previews and setup instructions.
 
-Weather and music cards are currently visual previews; live weather requires a provider/API and music controls need a media-session integration.
+## Install / use
+1. Install the APK from the successful **Actions → Android Debug APK** workflow run.
+2. Open Glass Studio once.
+3. Long-press an empty area of the home screen.
+4. Open **Widgets → Glass Studio**, then drag a widget onto the home screen.
 
 ## Build
-Open this project in Android Studio (Hedgehog or newer), allow Gradle sync, then run the `:app` configuration.
+The GitHub Actions workflow builds a debug APK on every push to `main` and when manually started from the Actions tab. It uses Java 17 and Gradle 8.9.
 
-Or download the APK from the **Actions → Android Debug APK** workflow artifact after a successful run.
+The APK artifact is named `Glass-Studio-debug`.
 
-Minimum Android version: Android 8.0 (API 26).
+## Notes
+These are real Android home-screen widgets built with Jetpack Glance. Android launchers control widget refresh timing and how transparency appears over the wallpaper. Live weather and interactive music controls are planned for later versions; those cards are not part of the current working widget set.
